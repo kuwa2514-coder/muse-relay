@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>チャットへ移動中</title>
+<style>
+  body { font-family: sans-serif; text-align: center; padding: 3em 1em; color: #333; }
+  a.btn { display: inline-block; margin-top: 1.5em; padding: 0.9em 2em; background: #2563eb; color: #fff; border-radius: 999px; text-decoration: none; font-size: 1.1em; }
+</style>
+<script>
+  var TARGET = "hatch://thread/a319ed24-278f-4ccc-8531-c704c119acea";
+  window.addEventListener("load", function () {
+    setTimeout(function () { window.location.href = TARGET; }, 600);
+  });
+</script>
+</head>
+<body>
+  <p>チャットへ移動しています…</p>
+  <p>自動で飛ばない場合は下のボタンを押してください。</p>
+  <a class="btn" href="hatch://thread/a319ed24-278f-4ccc-8531-c704c119acea">チャットを開く</a>
+</body>
+</html>
